@@ -1,0 +1,3 @@
+
+# Inventory vendor hashes require byte-exact checkouts.
+inventory_runtime/** -text
