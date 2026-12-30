@@ -23,3 +23,4 @@ XUAT_CATALOG_SKIN_SALE.cmd
 uplv_state/
 uplv_runtime/**/_data/
 !uplv_runtime/pve_runtime/vendor/*.pyc
+!inventory_runtime/account_runtime/vendor/*.pyc
